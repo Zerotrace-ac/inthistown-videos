@@ -1,0 +1,19 @@
+{"title":"One hundred words a day",
+ "caption":"In this town, you only get 100 words a day. So why were mine disappearing at night? 🤫 How long would you last? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot": "stare", "text": "Last night, someone stole my words.", "villain": "!SHH", "hit": true},
+ {"shot": "street", "text": "In this town, you get one hundred words a day.", "crowd": ["100", "88", "54", "97", "23", "61"]},
+ {"shot": "faces", "text": "Use them all, and you are silent until morning.", "crowd": ["3 LEFT", "SHH", "0", "SAVE IT", "1 LEFT", "..."]},
+ {"shot": "stage", "text": "If you run out, one man can help. The Word Seller.", "villain": "WORDS $"},
+ {"shot": "party", "text": "He sells extra words. And he never runs out.", "villain": "BLA BLA", "banner": "Buy words!"},
+ {"shot": "hero", "text": "I save mine. I always go to bed with thirty.", "hero": "30", "mood": "smile"},
+ {"shot": "alone", "text": "But this morning, I woke up with only one.", "hero": "!1"},
+ {"shot": "alone", "text": "So that night, I only pretended to sleep.", "hero": "...", "wind": true},
+ {"shot": "alone", "text": "At midnight, someone whispered at my window.", "hero": "?", "mood": "o"},
+ {"shot": "stare", "text": "It was the Word Seller, holding my counter.", "villain": "!MINE", "hit": true},
+ {"shot": "party", "text": "All this time, he had been selling us our own words.", "villain": "!SO WHAT", "banner": "Buy words!"},
+ {"shot": "climb", "text": "At noon, I climbed his stage, with my one word left.", "hero": "1", "villain": "!NO"},
+ {"shot": "shock", "text": "And I shouted it as loud as I could. Thief!", "hero": "!THIEF", "hit": true},
+ {"shot": "leave", "text": "The whole town understood. He ran and never came back.", "villain": "!OOPS"},
+ {"shot": "finale", "text": "Now words are free. But I still choose mine carefully.", "hero": "FREE"}
+ ]}
