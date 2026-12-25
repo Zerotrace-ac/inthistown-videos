@@ -166,7 +166,7 @@ def render_range(job):
     story, times, caps, lo, hi, out = job
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
     p = subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
-        '-c:v','libx264','-preset','veryfast','-crf','22','-pix_fmt','yuv420p',out], stdin=subprocess.PIPE)
+        '-c:v','libx264','-preset','veryfast','-crf','26','-pix_fmt','yuv420p',out], stdin=subprocess.PIPE)
     for i in range(lo, hi):
         frame(c, story, times, caps, i/FPS); surf.flush(); p.stdin.write(bytes(surf.get_data()))
     p.stdin.close(); assert p.wait() == 0
