@@ -1,0 +1,19 @@
+{"title":"Everyone hears your thoughts",
+ "caption":"In this town, everyone can hear your thoughts. Except mine... or so I thought 👀 Who was he? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot":"stare","text":"Somebody in this town has been lying to us.","villain":"!...","hit":true},
+ {"shot":"street","text":"Here, everyone can hear your thoughts.","crowd":["PIZZA?","SO TIRED","HE SMELLS","I'M LATE","NICE HAT","HUNGRY"]},
+ {"shot":"faces","text":"Every secret floats right above your head.","crowd":["I ATE IT","OH NO","WAS ME","SO BORED","HELP","CRINGE"]},
+ {"shot":"hero","text":"Except mine. Mine stays silent.","hero":"...","crowd":["WEIRDO","WHY?","SPOOKY","HMM"]},
+ {"shot":"stage","text":"Only one other person is silent. Our mayor.","villain":"..."},
+ {"shot":"party","text":"Everyone trusts him. He has nothing to hide.","villain":"...","banner":"Vote again!"},
+ {"shot":"reveal","text":"But tonight, his earpiece fell out.","villain":"...","wind":true},
+ {"shot":"reveal","text":"And suddenly, we could all hear him.","villain":"!I KNOW","hit":true},
+ {"shot":"stare","text":"He had been listening to everyone. Writing it all down.","villain":"!ALL OF U"},
+ {"shot":"stare","text":"Then he looked at me and whispered: your turn.","villain":"!UR TURN","hit":true},
+ {"shot":"alone","text":"So I did something I had never done.","hero":"..."},
+ {"shot":"climb","text":"I climbed onto the stage, right in front of everyone.","hero":"...","villain":"!NO"},
+ {"shot":"shock","text":"And I thought, as loud as I could: check his pockets!","hero":"!POCKETS","villain":"!UH OH","hit":true},
+ {"shot":"leave","text":"They found the notebook. He never came back.","villain":"!OOPS"},
+ {"shot":"finale","text":"Now my thoughts are loud. And the first one? I want his job.","hero":"MAYOR?"}
+ ]}
