@@ -7,6 +7,7 @@ from world import *
 FPS = 30
 VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_US-john-medium'))
 # Jede Szene: {"shot":..., "text":..., optional "hero","villain","crowd","banner","hit","wind","mood"}
+# night: true = Nachthimmel mit Mond und Sternen (in jedem shot).
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
 GOOD, BAD = hx('7dffa0'), RED
@@ -106,9 +107,19 @@ def crowd_labels(c, cam, gs, words):
     for i, (g, d) in enumerate(sorted(zip(gs, CROWD), key=lambda z: z[1]['p'][1])):
         head_badge(c, cam, g, words[i % len(words)], .6)
 
+def night_sky(c, T):
+    sky(c, hx('05071c'), hx('26305e'))
+    rng = np.random.default_rng(7)
+    for _ in range(90):
+        x, y, r, ph = rng.random()*W, rng.random()*H*.42, 2+rng.random()*3, rng.random()*6.3
+        c.arc(x, y, r, 0, 2*math.pi); c.set_source_rgba(1, 1, .92, .65+.35*math.sin(T*3+ph)); c.fill()
+    for r, a in ((135, .08), (105, .12), (78, 1)):
+        c.arc(880, 250, r, 0, 2*math.pi); c.set_source_rgba(1, .95, .75, a); c.fill()
+
 def draw(c, sc, t, k, T):
     shot = sc['shot']; mood = sc.get('mood')
-    if shot in ('stare', 'alone'): sky(c, hx('12081e'), hx('4a2150'))
+    if sc.get('night'): night_sky(c, T)
+    elif shot in ('stare', 'alone'): sky(c, hx('12081e'), hx('4a2150'))
     elif shot in ('hero', 'reveal', 'stage'): sky(c, hx('3f8fe0'), hx('bfe6ff'))
     else: sky(c, hx('17113f'), hx('6a4a98'))
     h, v, e = sc.get('hero', ''), sc.get('villain', ''), smooth(k)

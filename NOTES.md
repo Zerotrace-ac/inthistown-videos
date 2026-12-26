@@ -11,3 +11,4 @@
 - Ideenquelle: virlo.ai (Neugier-/Mystery-Hooks, Wendung). Nur Muster uebernommen.
 - Praemisse: Niemand erinnert sich an Dienstage; der Uhrmacher schliesst einen weg.
 - Neu: Hook mit Zettel in eigener Handschrift; Gegenspieler ist am Ende freundlich, die Wendung trifft die Hauptfigur.
+- Engine: neuer Szenen-Schluessel "night": true (Nachthimmel mit Mond und Sternen); 002 und 004 mit Stills geprueft. Video 004 um 10:59 UTC gepostet.
