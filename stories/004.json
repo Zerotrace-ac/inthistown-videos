@@ -1,0 +1,19 @@
+{"title":"Nobody remembers Tuesday",
+ "caption":"In this town, nobody remembers Tuesdays. So one night, I stayed awake... 🕛 Would you turn the key? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot":"stare","text":"I found a note in my own handwriting. Stay awake.","villain":"!TICK","mood":"flat","hit":true},
+ {"shot":"street","text":"In this town, nobody remembers Tuesdays.","crowd":["MONDAY","WED?","HUH?","TUE??","WHAT?","WED"]},
+ {"shot":"faces","text":"We fall asleep on Monday and wake up on Wednesday.","crowd":["ZZZ","HUH","ODD","OK","YAWN","HM"]},
+ {"shot":"stage","text":"The clockmaker says not to worry. Tuesdays are just shy.","villain":"SHY DAY"},
+ {"shot":"hero","text":"So on Monday, I drank three big cups of coffee.","hero":"AWAKE","crowd":["SLEEPY","NIGHT!","BYE","ZZZ"]},
+ {"shot":"alone","text":"At midnight, the big clock rang. Everyone fell asleep. Except me.","hero":"..."},
+ {"shot":"leave","text":"Then the clockmaker walked past, holding a giant key.","villain":"KEY","hit":true},
+ {"shot":"alone","text":"I followed him without making a sound.","hero":"SHH"},
+ {"shot":"stare","text":"He was not stealing Tuesdays. He was locking one away.","villain":"!LOCKED","mood":"flat","hit":true},
+ {"shot":"stare","text":"Years ago, a Tuesday got stuck. We lived it again, and again.","villain":"!AGAIN","mood":"o"},
+ {"shot":"stare","text":"Then he showed me a second note. Please, make us forget.","villain":"PLEASE","mood":"flat"},
+ {"shot":"alone","text":"It was signed by me.","hero":"!ME?","mood":"o","hit":true},
+ {"shot":"stare","text":"He offered me the key. Do you want to remember?","villain":"KEY?","mood":"smile"},
+ {"shot":"hero","text":"I looked at all the happy people, and I gave it back.","hero":"NO","mood":"smile","crowd":["HI!","SUNNY","LA LA","YAY"]},
+ {"shot":"finale","text":"Now it is Wednesday. And I left myself a new note. Go to sleep.","hero":"SLEEP"}
+ ]}

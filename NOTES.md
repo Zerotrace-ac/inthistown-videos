@@ -5,3 +5,9 @@
 - Ideenquelle: allgemeine Hook-Muster (mit dem Ereignis beginnen, konkrete Zahl; offene Frage in der Caption), virlo.ai und opus.pro. Nichts uebernommen.
 - Praemisse: 100 Woerter pro Tag; ein Wortverkaeufer stiehlt sie nachts.
 - Neu: Verlust-Hook in Szene 1, Zaehler als Schilder, Haendler als Gegenspieler statt Buergermeister.
+
+## 2026-12-26, Video 004 (Mittagslauf)
+- Zahlen: 002, 003 und das erste Video stehen bei 0 Views (evtl. verzoegerte Daten; Cache) -> keine Schluesse. Bitte am Konto pruefen.
+- Ideenquelle: virlo.ai (Neugier-/Mystery-Hooks, Wendung). Nur Muster uebernommen.
+- Praemisse: Niemand erinnert sich an Dienstage; der Uhrmacher schliesst einen weg.
+- Neu: Hook mit Zettel in eigener Handschrift; Gegenspieler ist am Ende freundlich, die Wendung trifft die Hauptfigur.
