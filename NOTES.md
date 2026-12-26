@@ -12,3 +12,9 @@
 - Praemisse: Niemand erinnert sich an Dienstage; der Uhrmacher schliesst einen weg.
 - Neu: Hook mit Zettel in eigener Handschrift; Gegenspieler ist am Ende freundlich, die Wendung trifft die Hauptfigur.
 - Engine: neuer Szenen-Schluessel "night": true (Nachthimmel mit Mond und Sternen); 002 und 004 mit Stills geprueft. Video 004 um 10:59 UTC gepostet.
+
+## 2026-12-26, Video 005 (Abendlauf)
+- Zahlen: alle 4 Videos zeigen 0 Views (Windsor-Cache); mittlere Sehdauer bei 003 aber 18 s, also evtl. nur verzoegert -> keine Schluesse.
+- Ideenquelle: virlo.ai (Cliffhanger/Mystery-Hooks, Wendung). Nur Muster uebernommen.
+- Praemisse: Spiegel zeigen den naechsten Tag; der Spiegelputzer malt sie selbst.
+- Neu: Hook mit winkendem Spiegelbild; Aufloesung durch bewusstes Gegenteil-Tun.

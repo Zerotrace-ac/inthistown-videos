@@ -1,0 +1,20 @@
+{"title":"The mirror shows tomorrow",
+ "caption":"In this town, mirrors show you tomorrow. Mine showed something I would never do... 🪞 Would you look? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot":"stare","text":"My mirror waved at me. I did not wave.","villain":"!HI","hit":true},
+ {"shot":"street","text":"In this town, every mirror shows you tomorrow.","crowd":["RAIN","CAKE!","NEW HAT","OH NO","A DOG","SOUP"]},
+ {"shot":"faces","text":"If it shows you tripping, you trip. Nobody argues.","crowd":["OOPS","WHY ME","OK","FINE","AGAIN?","SIGH"]},
+ {"shot":"stage","text":"The Mirror Man polishes them all, every single night.","villain":"SHINY"},
+ {"shot":"hero","text":"Mine always showed nice things. Until Saturday.","hero":"UH...","mood":"flat"},
+ {"shot":"alone","text":"It showed me handing him my piggy bank.","hero":"!PIGGY","mood":"o","hit":true},
+ {"shot":"alone","text":"So that night, I hid inside his shop.","hero":"SHH"},
+ {"shot":"stare","text":"He was not polishing mirrors. He was painting them.","villain":"!PAINT","hit":true},
+ {"shot":"stare","text":"Every tomorrow was just a picture he made up.","villain":"HEHE"},
+ {"shot":"party","text":"Cake, hats, soup. We bought whatever we saw.","villain":"YUM $","banner":"Buy cake!"},
+ {"shot":"reveal","text":"Then he spotted me, and held up a fresh mirror.","villain":"!LOOK","wind":true},
+ {"shot":"alone","text":"In it, I was walking home, saying nothing.","hero":"..."},
+ {"shot":"climb","text":"So I did the opposite. I ran onto his stage.","hero":"NOPE"},
+ {"shot":"shock","text":"And I wiped the paint off, in front of everyone!","villain":"!UH OH","hit":true},
+ {"shot":"leave","text":"He packed his brushes and left before breakfast.","villain":"!BYE"},
+ {"shot":"finale","text":"Now my mirror only shows today. Honestly? Much better.","hero":"TODAY"}
+ ]}
