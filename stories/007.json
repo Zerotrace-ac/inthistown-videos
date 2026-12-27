@@ -1,0 +1,18 @@
+{"title":"It is raining socks",
+ "caption":"It is raining socks, and it is my fault 🧦 What would you complain about? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot":"street","text":"It is raining socks. And that is my fault.","crowd":["SOCK!","HEY!","STINKY","SOCK?!","WHO?","EWW"],"hit":true},
+ {"shot":"faces","text":"In this town, the sky sends whatever you complain about.","crowd":["TOO DRY","UH OH","TOO HOT","SHH","OOPS","CAREFUL"]},
+ {"shot":"hero","text":"This morning, I said: I never have enough socks.","hero":"OOPS","mood":"flat","crowd":["YOU?!","NICE ONE","WOW","SIGH"]},
+ {"shot":"stage","text":"So the Weather Man made a new law. Never complain again.","villain":"SMILE!"},
+ {"shot":"party","text":"Everyone kept smiling. Even with socks in their soup.","villain":"SMILE!","banner":"Be happy!"},
+ {"shot":"alone","text":"But that night, gold coins rained on just one house.","hero":"GOLD?","mood":"o","hit":true},
+ {"shot":"alone","text":"So I sneaked up to his garden.","hero":"SHH"},
+ {"shot":"stare","text":"And there he was, crying: I never have enough gold!","villain":"!POOR ME","hit":true},
+ {"shot":"stare","text":"He banned complaining, so the sky would only hear him.","villain":"!ALL MINE"},
+ {"shot":"climb","text":"The next day, I climbed onto his stage.","hero":"AHEM","villain":"!NO"},
+ {"shot":"shock","text":"And I yelled: poor Weather Man! He has no socks at all!","hero":"!HA","villain":"!UH OH","hit":true},
+ {"shot":"reveal","text":"The sky heard me. Oh, it really heard me.","villain":"!HELP","wind":true},
+ {"shot":"leave","text":"He left town under a mountain of socks.","villain":"!MMPF"},
+ {"shot":"finale","text":"Now we complain very carefully. Ugh. I never get any puppies.","hero":"HEHE"}
+ ]}

@@ -26,3 +26,9 @@
 - Neu: kuerzer (13 Szenen), Hook "Schatten kuendigt", Humor im Ende.
 - Video 006 um 10:59 UTC gepostet.
 - Engine: neuer Szenen-Schluessel "rain": true (Regen); 002 und 006 mit Stills geprueft, Regen separat getestet.
+
+## 2026-12-27, Video 007 (Abendlauf)
+- Zahlen (Windsor-Cache): 006 160 Views, 7 Likes, mittlere Sehdauer 3,8 s; 005 171 Views, 3,4 s; die uebrigen 0 Views. Die meisten gehen in den ersten Sekunden -> Anfang weiter schaerfen, noch keine sicheren Schluesse.
+- Ideenquelle: virlo.ai, opus.pro (Bewegung und Konkretes im ersten Bild, offene Frage). Nur Muster uebernommen.
+- Praemisse: Der Himmel schickt, worueber man klagt; der Wettermann verbietet das Klagen.
+- Neu: Start direkt in der Strassenszene mit Kamerafahrt und kurzem Hook ("It is raining socks"), humorvolles Ende.
