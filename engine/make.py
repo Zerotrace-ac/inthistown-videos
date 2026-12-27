@@ -8,6 +8,7 @@ FPS = 30
 VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_US-john-medium'))
 # Jede Szene: {"shot":..., "text":..., optional "hero","villain","crowd","banner","hit","wind","mood"}
 # night: true = Nachthimmel mit Mond und Sternen (in jedem shot).
+# rain: true = Regen ueber der Szene (in jedem shot).
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
 GOOD, BAD = hx('7dffa0'), RED
@@ -116,6 +117,14 @@ def night_sky(c, T):
     for r, a in ((135, .08), (105, .12), (78, 1)):
         c.arc(880, 250, r, 0, 2*math.pi); c.set_source_rgba(1, .95, .75, a); c.fill()
 
+def rain(c, T):
+    rng = np.random.default_rng(11)
+    c.set_line_width(4); c.set_source_rgba(.75, .85, 1, .45)
+    for x, y, v, l in zip(rng.random(170)*(W+300), rng.random(170)*H, 1900+rng.random(170)*900, 45+rng.random(170)*55):
+        y = (y+v*T) % (H+200)-100; x -= y*.14
+        c.move_to(x, y); c.line_to(x-l*.14, y+l)
+    c.stroke()
+
 def draw(c, sc, t, k, T):
     shot = sc['shot']; mood = sc.get('mood')
     if sc.get('night'): night_sky(c, T)
@@ -189,7 +198,9 @@ def frame(c, story, times, caps, T):
     age = T-a-.1 if sc.get('hit') else -1
     z = 1 + .03*(T-a)/(b-a) + (.12*math.exp(-age*5) if age >= 0 else 0); sh = 18*math.exp(-age*6) if age >= 0 else 0
     c.translate(W/2+math.sin(T*90)*sh, H*.45+math.cos(T*77)*sh); c.scale(z, z); c.translate(-W/2, -H*.45)
-    draw(c, sc, T-a, (T-a)/(b-a), T); c.restore()
+    draw(c, sc, T-a, (T-a)/(b-a), T)
+    if sc.get('rain'): rain(c, T)
+    c.restore()
     g = cairo.RadialGradient(W/2, H*.45, 500, W/2, H*.45, 1250)
     g.add_color_stop_rgba(0,0,0,0,0); g.add_color_stop_rgba(1,0,0,0,.72); c.set_source(g); c.paint()
     for s0, s1, w in caps:

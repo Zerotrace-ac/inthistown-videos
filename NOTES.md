@@ -24,3 +24,5 @@
 - Ideenquelle: virlo.ai (Neugier-Hook, mit der Wendung beginnen, kurze Captions). Nur Muster uebernommen.
 - Praemisse: Wer seinem Schatten nie dankt, dem kuendigt er; der Lampenverkaeufer faengt die Schatten.
 - Neu: kuerzer (13 Szenen), Hook "Schatten kuendigt", Humor im Ende.
+- Video 006 um 10:59 UTC gepostet.
+- Engine: neuer Szenen-Schluessel "rain": true (Regen); 002 und 006 mit Stills geprueft, Regen separat getestet.
