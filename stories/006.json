@@ -1,0 +1,17 @@
+{"title":"My shadow quit",
+ "caption":"My shadow quit. At least, that is what the note said... 🕯️ Do you thank yours? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot":"stare","text":"My shadow just quit. It left a note.","villain":"!BYE","night":true,"hit":true},
+ {"shot":"street","text":"In this town, if you never thank your shadow, it leaves.","crowd":["THANKS!","TY PAL","MY HERO","CHEERS","THANK U","XOXO"]},
+ {"shot":"faces","text":"And nobody trusts a person without one.","crowd":["WHO?","HMM","SUS","NOPE","RUDE","YIKES"]},
+ {"shot":"hero","text":"I had not said thank you in nine years.","hero":"OOPS","crowd":["TSK","WOW","NINE?!","OH DEAR"]},
+ {"shot":"stage","text":"Then the lamp seller offered me a brand new one.","villain":"NEW $5"},
+ {"shot":"party","text":"Half the town had bought one already. Such polite shadows.","villain":"SO NICE","banner":"New shadows!"},
+ {"shot":"reveal","text":"But then his big coat flew open.","villain":"!UH OH","wind":true},
+ {"shot":"shock","text":"Inside was a jar. And in the jar, my shadow!","hero":"!MINE","villain":"!SHH","hit":true},
+ {"shot":"stare","text":"It never quit. He wrote all those notes himself.","villain":"!SNEAKY","hit":true},
+ {"shot":"climb","text":"So I climbed up and opened the jar.","hero":"OPEN","villain":"!NO"},
+ {"shot":"leave","text":"Every trapped shadow chased him out of town.","villain":"!HELP"},
+ {"shot":"alone","text":"Mine came back. I said thank you right away.","hero":"THANKS"},
+ {"shot":"finale","text":"Then it wrote me a real note. Nine years? You owe me ice cream.","hero":"DEAL!"}
+ ]}

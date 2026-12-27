@@ -18,3 +18,9 @@
 - Ideenquelle: virlo.ai (Cliffhanger/Mystery-Hooks, Wendung). Nur Muster uebernommen.
 - Praemisse: Spiegel zeigen den naechsten Tag; der Spiegelputzer malt sie selbst.
 - Neu: Hook mit winkendem Spiegelbild; Aufloesung durch bewusstes Gegenteil-Tun.
+
+## 2026-12-27, Video 006 (Mittagslauf)
+- Zahlen (Windsor-Cache): 005 (Spiegel) erstmals 170 Views, mittlere Sehdauer 3,4 s von 62 s, 1 % zu Ende gesehen; die uebrigen 4 weiter 0 Views. Ein einzelner Wert -> noch keine Schluesse, aber der Anfang und die Laenge verdienen Beachtung.
+- Ideenquelle: virlo.ai (Neugier-Hook, mit der Wendung beginnen, kurze Captions). Nur Muster uebernommen.
+- Praemisse: Wer seinem Schatten nie dankt, dem kuendigt er; der Lampenverkaeufer faengt die Schatten.
+- Neu: kuerzer (13 Szenen), Hook "Schatten kuendigt", Humor im Ende.
