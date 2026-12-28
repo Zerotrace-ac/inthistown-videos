@@ -32,3 +32,9 @@
 - Ideenquelle: virlo.ai, opus.pro (Bewegung und Konkretes im ersten Bild, offene Frage). Nur Muster uebernommen.
 - Praemisse: Der Himmel schickt, worueber man klagt; der Wettermann verbietet das Klagen.
 - Neu: Start direkt in der Strassenszene mit Kamerafahrt und kurzem Hook ("It is raining socks"), humorvolles Ende.
+
+## 2026-12-28, Video 008 (Mittagslauf)
+- Zahlen (Windsor-Cache): 005 171 Views (3,4 s), 006 164 Views, 7 Likes (4,1 s), 007 167 Views, 2 Likes (4,4 s); die uebrigen 0 Views. Kurze Hooks mit Ereignis halten etwas laenger; noch wenig Daten.
+- Ideenquelle: virlo.ai, opus.pro (Hook in unter 3 s, ueberraschendste Zeile zuerst, Bewegung im ersten Bild). Nur Muster uebernommen.
+- Praemisse: Der lauteste Nieser wird Buergermeister; der alte Buergermeister hilft mit Pfeffer nach.
+- Neu: Hook ist ein einzelnes Geraeusch ("Achoo!"); Gegenspieler will das Amt loswerden.

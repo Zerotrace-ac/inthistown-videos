@@ -1,0 +1,19 @@
+{
+ "title": "I sneezed and became Mayor",
+ "caption": "I sneezed once. Now I am the Mayor 🤧 Would you take the job? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot": "hero", "text": "Achoo! Oh no. Now I am the Mayor.", "hero": "ACHOO!", "mood": "o", "crowd": ["MAYOR!", "YAY!", "MAYOR!", "WOW"], "hit": true},
+ {"shot": "faces", "text": "In this town, the loudest sneeze gets the Mayor's job.", "crowd": ["WOW", "LOUD", "BYE", "UH OH", "NICE", "OOF"]},
+ {"shot": "stage", "text": "The old Mayor danced. He looked far too happy.", "villain": "FREE!", "banner": "New Mayor"},
+ {"shot": "hero", "text": "Then I saw the job. Count every pigeon. Twice.", "hero": "HUH?", "crowd": ["COO", "COO", "COO", "COO"]},
+ {"shot": "party", "text": "Sign nine hundred papers. Taste every soup. Smile all day.", "villain": "LUCKY!", "banner": "Go Mayor!"},
+ {"shot": "alone", "text": "By night, I had one wish. A giant sneeze.", "hero": "AH... AH", "night": true},
+ {"shot": "alone", "text": "But nothing came. Not even a tiny one.", "hero": "...", "night": true},
+ {"shot": "street", "text": "So I asked around. Who sneezed before me?", "crowd": ["HIM", "HIM", "HIM!", "ALSO HIM", "SHH", "HIM"]},
+ {"shot": "stare", "text": "Nobody. He had been Mayor for twenty years.", "villain": "!UH...", "mood": "o", "hit": true},
+ {"shot": "reveal", "text": "And then I found his secret. A big jar of pepper.", "villain": "!PEPPER", "wind": true, "hit": true},
+ {"shot": "stare", "text": "He blew it at my nose, so he could finally nap.", "villain": "!NAP!"},
+ {"shot": "climb", "text": "So I climbed onto the stage, holding that jar.", "villain": "!NO NO"},
+ {"shot": "shock", "text": "One puff. He sneezed so loud, the windows rattled.", "villain": "!ACHOO!", "hit": true, "wind": true},
+ {"shot": "finale", "text": "He is the Mayor again. And I keep the pepper. Just in case.", "hero": "HEHE"}
+ ]}
