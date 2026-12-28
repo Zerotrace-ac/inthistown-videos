@@ -38,3 +38,5 @@
 - Ideenquelle: virlo.ai, opus.pro (Hook in unter 3 s, ueberraschendste Zeile zuerst, Bewegung im ersten Bild). Nur Muster uebernommen.
 - Praemisse: Der lauteste Nieser wird Buergermeister; der alte Buergermeister hilft mit Pfeffer nach.
 - Neu: Hook ist ein einzelnes Geraeusch ("Achoo!"); Gegenspieler will das Amt loswerden.
+- Video 008 um 10:59 UTC gepostet.
+- Engine: Schilder von Figuren am Rand werden ins Bild geschoben (nichts mehr halb abgeschnitten); 002 und 008 mit Stills geprueft.

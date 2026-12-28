@@ -155,7 +155,10 @@ def badge(c, x, y, s, label, col, angle=0, red=False):
 def head_badge(c, cam, g, label, size=.75, col=(1,1,1), up=3.55, **kw):
     v = cam.view(g.pos + [0,up,0])
     if v[2] < .8: return
-    x, y = cam.proj(v); badge(c, x, y, min(cam.F*size/v[2], 330), label, col, **kw)
+    x, y = cam.proj(v); s = min(cam.F*size/v[2], 330)
+    if 0 < x < W:  # Schild ganz im Bild halten (Rand 40 px wegen Zoom)
+        m = s*max(1.25, .62*len(label)+.5)/2 + 40; x = min(max(x, m), W-m)
+    badge(c, x, y, s, label, col, **kw)
 
 RED = hx('e5262f')
 def smooth(x): x = min(1,max(0,x)); return x*x*(3-2*x)

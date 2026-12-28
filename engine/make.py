@@ -9,6 +9,7 @@ VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_
 # Jede Szene: {"shot":..., "text":..., optional "hero","villain","crowd","banner","hit","wind","mood"}
 # night: true = Nachthimmel mit Mond und Sternen (in jedem shot).
 # rain: true = Regen ueber der Szene (in jedem shot).
+# Schilder am Bildrand werden nach innen geschoben, damit nichts abgeschnitten wird.
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
 GOOD, BAD = hx('7dffa0'), RED
