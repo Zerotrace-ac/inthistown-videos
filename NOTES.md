@@ -40,3 +40,9 @@
 - Neu: Hook ist ein einzelnes Geraeusch ("Achoo!"); Gegenspieler will das Amt loswerden.
 - Video 008 um 10:59 UTC gepostet.
 - Engine: Schilder von Figuren am Rand werden ins Bild geschoben (nichts mehr halb abgeschnitten); 002 und 008 mit Stills geprueft.
+
+## 2026-12-28, Video 009 (Abendlauf)
+- Zahlen: 008 (Nieser) 80 Views nach wenigen Stunden, 7 Likes, mittlere Sehdauer 10 s, 6 % zu Ende; 007 167/4,4 s, 006 164/4,1 s, 005 171/3,4 s. Koerper-Geraeusch plus absurde Folge als Hook lief bisher am besten (noch wenig Daten).
+- Ideenquelle: virlo.ai (mit der Wendung/dem Ereignis beginnen, kurze Caption). Nur Muster uebernommen.
+- Praemisse: Jeder Schluckauf hebt einen hoeher; der Leiterverkaeufer mischt Sprudel in den Brunnen.
+- Neu: Schreck als Ausweg, Pointe ueber das Preisschild.

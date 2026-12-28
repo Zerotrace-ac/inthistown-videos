@@ -1,0 +1,19 @@
+{
+ "title": "My hiccups made me float",
+ "caption": "One hiccup and my feet left the floor 🎈 What would scare yours away? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot": "hero", "text": "Hic! My feet just left the floor.", "hero": "HIC!", "mood": "o", "crowd": ["UP!", "WHOA", "BYE!", "OH NO"], "hit": true},
+ {"shot": "faces", "text": "In this town, every hiccup lifts you higher.", "crowd": ["HIC!", "HIC", "WHEE", "HELP", "HIC!!", "UP UP"]},
+ {"shot": "street", "text": "Only one thing brings you down. A good scare.", "crowd": ["BOO!", "EEK", "BOO", "NOPE", "BOO!!", "MEH"]},
+ {"shot": "stage", "text": "Or a ladder. Luckily, one man sells them.", "villain": "LADDERS!", "banner": "Big Sale"},
+ {"shot": "party", "text": "Business was great. The whole town kept hiccuping.", "villain": "KA-CHING", "banner": "Buy Now!"},
+ {"shot": "alone", "text": "By night, I was higher than the clock tower.", "hero": "HIC...", "night": true},
+ {"shot": "alone", "text": "I tried ghost stories. Scary faces. Nothing worked.", "hero": "BOO?", "night": true},
+ {"shot": "reveal", "text": "But from up there, I saw him. Pouring fizz into our fountain.", "villain": "!FIZZ", "night": true, "wind": true, "hit": true},
+ {"shot": "stare", "text": "He saw me too. He smiled, and held up a ladder.", "villain": "!DEAL?", "night": true},
+ {"shot": "stare", "text": "Then I read the price tag.", "hero": "...", "night": true},
+ {"shot": "shock", "text": "Nine thousand coins! I was so scared, my hiccups stopped.", "hero": "!WHAT?!", "night": true, "hit": true},
+ {"shot": "climb", "text": "I landed on the stage and told everyone about the fizz.", "villain": "!NO NO"},
+ {"shot": "leave", "text": "Now he drinks from that fountain. Every single morning.", "villain": "!HIC!"},
+ {"shot": "finale", "text": "Now he needs a ladder. Guess who sells them?", "hero": "SALE!"}
+ ]}
