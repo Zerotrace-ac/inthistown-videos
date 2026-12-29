@@ -46,3 +46,9 @@
 - Ideenquelle: virlo.ai (mit der Wendung/dem Ereignis beginnen, kurze Caption). Nur Muster uebernommen.
 - Praemisse: Jeder Schluckauf hebt einen hoeher; der Leiterverkaeufer mischt Sprudel in den Brunnen.
 - Neu: Schreck als Ausweg, Pointe ueber das Preisschild.
+
+## 2026-12-29, Video 010 (Mittagslauf)
+- Zahlen (Windsor-Cache): 008 (Nieser) 81 Views, 7 Likes, Sehdauer 10 s, 6 % zu Ende; 009 (Schluckauf) 74 Views, 1 Like, 5,4 s; 007 168/4,4 s, 006 164/4,1 s, 005 171/3,4 s. Geraeusch-Hook weiter vorn, noch wenig Daten.
+- Ideenquelle: virlo.ai (Cliffhanger-/Mystery-Hook zuerst, kein langer Vorlauf, kurze Caption). Nur Muster uebernommen.
+- Praemisse: Wer ein Gaehnen auffaengt, schlaeft ein; der Bibliothekar spielt das Gaehnen ab, um in Ruhe zu lesen.
+- Neu: Gegenspieler will nur Stille; Sieg durch Spoiler.

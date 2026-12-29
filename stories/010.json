@@ -1,0 +1,18 @@
+{
+ "title": "I yawned and the town fell asleep",
+ "caption": "I yawned once. Then the whole town hit the floor 🥱 Did you just yawn too? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot": "hero", "text": "Yawn! Oh no. They all fell asleep.", "hero": "YAAAWN", "mood": "o", "crowd": ["ZZZ", "ZZZ", "ZZZ", "ZZZ"], "hit": true},
+ {"shot": "faces", "text": "In this town, if you catch a yawn, you sleep.", "crowd": ["YAWN", "ZZZ", "NO NO", "ZZZ", "HUH?", "YAWN"]},
+ {"shot": "street", "text": "The baker snored in the bread. The mailman hugged a mailbox.", "crowd": ["ZZZ", "SNORE", "MOM?", "ZZZ", "COMFY", "SNORE"]},
+ {"shot": "party", "text": "Even the birthday party was snoring.", "villain": "ZZZ", "banner": "Happy B-Day"},
+ {"shot": "alone", "text": "I was the only one awake. Or so I thought.", "hero": "HELLO?"},
+ {"shot": "stare", "text": "But the old librarian was wide awake. He was wearing earplugs.", "villain": "!SHH"},
+ {"shot": "reveal", "text": "He had recorded my yawn. Now he played it on repeat.", "villain": "!REPLAY", "wind": true, "hit": true},
+ {"shot": "stare", "text": "I just want to finish my book, he whispered. In silence.", "villain": "QUIET"},
+ {"shot": "alone", "text": "I shouted. I banged pots. Nobody woke up.", "hero": "WAKE UP", "night": true},
+ {"shot": "climb", "text": "So I took his book and opened the last page.", "hero": "HEHE", "villain": "!NO"},
+ {"shot": "shock", "text": "I read the ending out loud. He screamed, spoiler!", "villain": "!SPOILER", "hit": true},
+ {"shot": "finale", "text": "His scream woke the whole town. Every single person.", "hero": "YAY!"},
+ {"shot": "leave", "text": "Now he will not speak to me. Finally, some quiet.", "villain": "HMPH"}
+ ]}
