@@ -9,6 +9,7 @@ VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_
 # Jede Szene: {"shot":..., "text":..., optional "hero","villain","crowd","banner","hit","wind","mood"}
 # night: true = Nachthimmel mit Mond und Sternen (in jedem shot).
 # rain: true = Regen ueber der Szene (in jedem shot).
+# snow: true = Schneefall ueber der Szene (in jedem shot).
 # Schilder am Bildrand werden nach innen geschoben, damit nichts abgeschnitten wird.
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
@@ -126,6 +127,14 @@ def rain(c, T):
         c.move_to(x, y); c.line_to(x-l*.14, y+l)
     c.stroke()
 
+def snow(c, T):
+    rng = np.random.default_rng(13)
+    c.set_source_rgba(1, 1, 1, .8)
+    for x, y, v, r, ph in zip(rng.random(190)*W, rng.random(190)*H, 140+rng.random(190)*180, 3+rng.random(190)*6, rng.random(190)*6.3):
+        y = (y+v*T) % (H+40)-20
+        c.new_sub_path(); c.arc(x+28*math.sin(T*1.4+ph), y, r, 0, 2*math.pi)
+    c.fill()
+
 def draw(c, sc, t, k, T):
     shot = sc['shot']; mood = sc.get('mood')
     if sc.get('night'): night_sky(c, T)
@@ -201,6 +210,7 @@ def frame(c, story, times, caps, T):
     c.translate(W/2+math.sin(T*90)*sh, H*.45+math.cos(T*77)*sh); c.scale(z, z); c.translate(-W/2, -H*.45)
     draw(c, sc, T-a, (T-a)/(b-a), T)
     if sc.get('rain'): rain(c, T)
+    if sc.get('snow'): snow(c, T)
     c.restore()
     g = cairo.RadialGradient(W/2, H*.45, 500, W/2, H*.45, 1250)
     g.add_color_stop_rgba(0,0,0,0,0); g.add_color_stop_rgba(1,0,0,0,.72); c.set_source(g); c.paint()

@@ -52,3 +52,5 @@
 - Ideenquelle: virlo.ai (Cliffhanger-/Mystery-Hook zuerst, kein langer Vorlauf, kurze Caption). Nur Muster uebernommen.
 - Praemisse: Wer ein Gaehnen auffaengt, schlaeft ein; der Bibliothekar spielt das Gaehnen ab, um in Ruhe zu lesen.
 - Neu: Gegenspieler will nur Stille; Sieg durch Spoiler.
+- Video 010 um 10:59 UTC gepostet.
+- Engine: neuer Szenen-Schluessel "snow": true (Schneefall); 002 und 010 mit Stills geprueft, Schnee separat getestet.
