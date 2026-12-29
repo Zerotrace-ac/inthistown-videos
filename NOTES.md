@@ -54,3 +54,9 @@
 - Neu: Gegenspieler will nur Stille; Sieg durch Spoiler.
 - Video 010 um 10:59 UTC gepostet.
 - Engine: neuer Szenen-Schluessel "snow": true (Schneefall); 002 und 010 mit Stills geprueft, Schnee separat getestet.
+
+## 2026-12-29, Video 011 (Abendlauf)
+- Zahlen (Windsor): 008 (Nieser) 81 Views, 7 Likes, Sehdauer 10 s; 010 (Gaehnen) 72 Views, 3 Likes, 3,7 s; 009 74/5,4 s; 007 168/4,4 s; 006 164/4,1 s; 005 171/3,4 s. Noch wenig Daten, kein klarer Sieger.
+- Ideenquelle: allgemeine Hook-Muster (Suchergebnisse zu Storytime-Hooks: Ereignis zuerst). Nur Muster uebernommen.
+- Praemisse: Ein Knurren bei Nacht heisst Monster; der Monsterjaeger lebt von den Kuchen.
+- Neu: Verwechslung statt Kraft-Regel; Gegenspieler wird am Ende selbst gejagt.

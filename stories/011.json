@@ -1,0 +1,101 @@
+{
+ "title": "My stomach started a monster hunt",
+ "caption": "My stomach growled once. Now the whole town is hunting me 🥞 Would you own up? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes": [
+  {
+   "shot": "hero",
+   "text": "Grrrr. Oh no. They heard my stomach.",
+   "hero": "GRRRR!",
+   "mood": "o",
+   "crowd": null,
+   "hit": true
+  },
+  {
+   "shot": "faces",
+   "text": "In this town, a growl at night means a monster.",
+   "crowd": [
+    "RUN!",
+    "WHERE?",
+    "OH NO",
+    "EEK!",
+    "HIDE!",
+    "EEK"
+   ],
+   "night": true
+  },
+  {
+   "shot": "stage",
+   "text": "The monster hunter rang his big bell.",
+   "villain": "!DING",
+   "night": true
+  },
+  {
+   "shot": "party",
+   "text": "Catch the beast, he shouted, and pay me ten pies.",
+   "villain": "!10 PIES",
+   "banner": "Monster hunt",
+   "night": true
+  },
+  {
+   "shot": "street",
+   "text": "Everyone grabbed a net. Even my grandma.",
+   "crowd": [
+    "NET!",
+    "GOT ONE",
+    "WHERE?",
+    "HERE!",
+    "SHH",
+    "GRANDMA"
+   ],
+   "night": true
+  },
+  {
+   "shot": "alone",
+   "text": "I hid and held my belly. It growled again.",
+   "hero": "GRRRRR",
+   "night": true
+  },
+  {
+   "shot": "stare",
+   "text": "The hunter found me. He smiled and whispered: I know.",
+   "villain": "!AHA",
+   "night": true,
+   "hit": true
+  },
+  {
+   "shot": "stare",
+   "text": "There never was a monster, he said. I just love free pies.",
+   "villain": "SHH",
+   "night": true
+  },
+  {
+   "shot": "climb",
+   "text": "So I ran to the stage, carrying a giant stack of pancakes.",
+   "hero": "YUM",
+   "villain": "!HEY"
+  },
+  {
+   "shot": "shock",
+   "text": "I ate them all. My stomach went quiet. His did not.",
+   "villain": "!GRRRR",
+   "hit": true
+  },
+  {
+   "shot": "reveal",
+   "text": "His growl was so loud that his hat shook.",
+   "villain": "!GRRRRR",
+   "wind": true,
+   "hit": true
+  },
+  {
+   "shot": "leave",
+   "text": "The whole town chased him with nets. He is still running.",
+   "villain": "NOT ME"
+  },
+  {
+   "shot": "finale",
+   "text": "Now I am the monster hunter. My price? Pancakes.",
+   "hero": "YUM!"
+  }
+ ]
+}
