@@ -68,3 +68,9 @@
 - Neu: Trick des Gegenspielers gegen ihn selbst gewendet (Hoeren als Regel).
 - Video 012 um 10:59 UTC gepostet.
 - Engine: neuer Szenen-Schluessel "fog": true (Nebelschwaden); 002 und 012 mit Stills geprueft, Nebel separat getestet.
+
+## 2026-12-30, Video 013 (Abendlauf)
+- Zahlen (Windsor): 012 (Klick) 76 Views, mittlere Sehdauer 7,4 s; 008 (Nieser) 83, 7 Likes, 9,9 s; 011 96/4,1 s; 010 72/3,7 s; 009 75/5,3 s; 007 168/4,4 s; 006 164/4,1 s; 005 171/3,4 s. Ereignis-Hooks mit eigener Aktion (Nieser, Klick) halten etwas laenger; noch wenig Daten.
+- Ideenquelle: eigene Zahlen und allgemeines Hook-Muster (eigene Aktion, sofortige Folge); Websuche brachte nichts Uebernommenes.
+- Praemisse: Wer einer Statue winkt, ist ihr bester Freund; der Parkwaechter, der das Winken verbietet, ist selbst eine Statue.
+- Neu: Gegenspieler ist selbst das Verbotene und wird durch Freundlichkeit gerettet.

@@ -1,0 +1,20 @@
+{
+ "title": "I waved at a statue",
+ "caption": "I waved at a statue once. It waved back 🗿 Would you wave again? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes": [
+  {"shot": "hero", "text": "I waved at a statue. It waved back.", "hero": "HI!", "mood": "o", "hit": true, "crowd": null},
+  {"shot": "faces", "text": "In this town, waving at statues is against the rules.", "crowd": ["NO!", "STOP", "HANDS!", "SHH", "NEVER", "OH NO"]},
+  {"shot": "street", "text": "If you wave, the statue thinks you are best friends.", "crowd": ["BUDDY?", "RUN", "UH OH", "NOPE", "BYE", "YIKES"]},
+  {"shot": "alone", "text": "That night, I heard stone feet behind me.", "hero": "STOMP?", "night": true},
+  {"shot": "shock", "text": "The statue was holding my lost glove.", "villain": "GLOVE!", "mood": "smile", "night": true},
+  {"shot": "stage", "text": "The park keeper made that rule, years ago.", "villain": "NO WAVE"},
+  {"shot": "party", "text": "Every day he shouts it, with his hands in his pockets.", "villain": "!NEVER", "banner": "Do not wave"},
+  {"shot": "stare", "text": "He saw my new friend and yelled: send it away!", "villain": "!SHOO", "hit": true},
+  {"shot": "climb", "text": "But the statue just pointed at his shoes.", "hero": "SHOES?", "villain": "!NO NO"},
+  {"shot": "reveal", "text": "They were made of stone. So were his ankles.", "villain": "!UH OH", "wind": true, "hit": true},
+  {"shot": "stare", "text": "He was a statue too. Nobody had waved in fifty years.", "villain": "..."},
+  {"shot": "shock", "text": "He was slowly turning back to stone. So I waved.", "hero": "HELLO!", "villain": "!...", "hit": true},
+  {"shot": "party", "text": "He blinked, smiled, and waved back with both hands.", "villain": "FRIEND!", "banner": "Wave day"},
+  {"shot": "finale", "text": "Now two statues walk me to school. Every. Single. Day.", "hero": "HELP?"}
+ ]
+}
