@@ -1,0 +1,99 @@
+{
+ "title": "One click froze the whole town",
+ "caption": "I clicked a pen once. The whole town froze 🖊️ Would you click it again? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes": [
+  {
+   "shot": "hero",
+   "text": "Click! Oh no. The whole town just stopped.",
+   "hero": "CLICK!",
+   "mood": "o",
+   "hit": true,
+   "crowd": null
+  },
+  {
+   "shot": "faces",
+   "text": "In this town, a pen click freezes everyone who hears it.",
+   "crowd": [
+    "STUCK",
+    "...",
+    "HELP",
+    "...",
+    "HUH?",
+    "..."
+   ]
+  },
+  {
+   "shot": "street",
+   "text": "The next click wakes them up. So pens are banned.",
+   "crowd": [
+    "NO PENS",
+    "BANNED",
+    "SHH",
+    "PENCIL?",
+    "NO CLICK",
+    "SAFE"
+   ]
+  },
+  {
+   "shot": "alone",
+   "text": "But I found a shiny one under my seat.",
+   "hero": "A PEN?"
+  },
+  {
+   "shot": "shock",
+   "text": "Then I heard laughing. Someone was not frozen.",
+   "villain": "HA HA",
+   "mood": "smile"
+  },
+  {
+   "shot": "stage",
+   "text": "It was the pie judge, wearing big fluffy earmuffs.",
+   "villain": "EARMUFFS"
+  },
+  {
+   "shot": "party",
+   "text": "He leaves pens all over town before the pie contest.",
+   "villain": "!MY PIES",
+   "banner": "Pie contest"
+  },
+  {
+   "shot": "stare",
+   "text": "When everyone freezes, he eats every single pie.",
+   "villain": "!YUM"
+  },
+  {
+   "shot": "stare",
+   "text": "He saw my pen and whispered: click it again.",
+   "villain": "!CLICK",
+   "hit": true
+  },
+  {
+   "shot": "climb",
+   "text": "So I ran up to him and pulled off his earmuffs.",
+   "hero": "GOTCHA"
+  },
+  {
+   "shot": "shock",
+   "text": "Click! He froze with a spoon in his mouth.",
+   "villain": "!...",
+   "hit": true
+  },
+  {
+   "shot": "reveal",
+   "text": "Then I put the earmuffs back on him, and clicked again.",
+   "villain": "!...",
+   "wind": true
+  },
+  {
+   "shot": "party",
+   "text": "The town woke up. He never heard that click.",
+   "villain": "STILL",
+   "banner": "Free pie"
+  },
+  {
+   "shot": "finale",
+   "text": "Now I judge the pies. And yes, I kept the pen.",
+   "hero": "CLICK?"
+  }
+ ]
+}

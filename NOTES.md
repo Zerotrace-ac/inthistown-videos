@@ -60,3 +60,9 @@
 - Ideenquelle: allgemeine Hook-Muster (Suchergebnisse zu Storytime-Hooks: Ereignis zuerst). Nur Muster uebernommen.
 - Praemisse: Ein Knurren bei Nacht heisst Monster; der Monsterjaeger lebt von den Kuchen.
 - Neu: Verwechslung statt Kraft-Regel; Gegenspieler wird am Ende selbst gejagt.
+
+## 2026-12-30, Video 012 (Mittagslauf)
+- Zahlen (Windsor): 008 (Nieser) 82 Views, 7 Likes, Sehdauer 9,9 s; 011 95/4,2 s; 010 72/3,7 s; 009 75/5,3 s; 007 168/4,4 s; 006 164/4,1 s; 005 171/3,4 s. Geraeusch-Hook beim Nieser weiter vorn, aber nicht bei jedem Geraeusch.
+- Ideenquelle: virlo.ai (Trendseite 21.12.: Neugier-/Mystery-Hooks vor Frage-Hooks). Nur Muster uebernommen.
+- Praemisse: Ein Kugelschreiber-Klick friert alle ein; der Kuchenrichter traegt Ohrenschuetzer und isst alle Kuchen.
+- Neu: Trick des Gegenspielers gegen ihn selbst gewendet (Hoeren als Regel).
