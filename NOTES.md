@@ -66,3 +66,5 @@
 - Ideenquelle: virlo.ai (Trendseite 21.12.: Neugier-/Mystery-Hooks vor Frage-Hooks). Nur Muster uebernommen.
 - Praemisse: Ein Kugelschreiber-Klick friert alle ein; der Kuchenrichter traegt Ohrenschuetzer und isst alle Kuchen.
 - Neu: Trick des Gegenspielers gegen ihn selbst gewendet (Hoeren als Regel).
+- Video 012 um 10:59 UTC gepostet.
+- Engine: neuer Szenen-Schluessel "fog": true (Nebelschwaden); 002 und 012 mit Stills geprueft, Nebel separat getestet.

@@ -10,6 +10,7 @@ VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_
 # night: true = Nachthimmel mit Mond und Sternen (in jedem shot).
 # rain: true = Regen ueber der Szene (in jedem shot).
 # snow: true = Schneefall ueber der Szene (in jedem shot).
+# fog: true = treibende Nebelschwaden ueber der Szene (in jedem shot).
 # Schilder am Bildrand werden nach innen geschoben, damit nichts abgeschnitten wird.
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
@@ -135,6 +136,14 @@ def snow(c, T):
         c.new_sub_path(); c.arc(x+28*math.sin(T*1.4+ph), y, r, 0, 2*math.pi)
     c.fill()
 
+def fog(c, T):
+    rng = np.random.default_rng(17)
+    for x, y, v, r in zip(rng.random(16)*(W+800), H*.3+rng.random(16)*H*.6, 25+rng.random(16)*55, 260+rng.random(16)*260):
+        c.save(); c.translate((x+v*T) % (W+800)-400, y); c.scale(1, .38)
+        g = cairo.RadialGradient(0, 0, 0, 0, 0, r)
+        g.add_color_stop_rgba(0, .86, .88, .95, .3); g.add_color_stop_rgba(1, .86, .88, .95, 0)
+        c.set_source(g); c.arc(0, 0, r, 0, 2*math.pi); c.fill(); c.restore()
+
 def draw(c, sc, t, k, T):
     shot = sc['shot']; mood = sc.get('mood')
     if sc.get('night'): night_sky(c, T)
@@ -211,6 +220,7 @@ def frame(c, story, times, caps, T):
     draw(c, sc, T-a, (T-a)/(b-a), T)
     if sc.get('rain'): rain(c, T)
     if sc.get('snow'): snow(c, T)
+    if sc.get('fog'): fog(c, T)
     c.restore()
     g = cairo.RadialGradient(W/2, H*.45, 500, W/2, H*.45, 1250)
     g.add_color_stop_rgba(0,0,0,0,0); g.add_color_stop_rgba(1,0,0,0,.72); c.set_source(g); c.paint()
