@@ -11,6 +11,7 @@ VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_
 # rain: true = Regen ueber der Szene (in jedem shot).
 # snow: true = Schneefall ueber der Szene (in jedem shot).
 # fog: true = treibende Nebelschwaden ueber der Szene (in jedem shot).
+# fireworks: true = Feuerwerk am Himmel hinter den Haeusern (in jedem shot).
 # Schilder am Bildrand werden nach innen geschoben, damit nichts abgeschnitten wird.
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
@@ -120,6 +121,20 @@ def night_sky(c, T):
     for r, a in ((135, .08), (105, .12), (78, 1)):
         c.arc(880, 250, r, 0, 2*math.pi); c.set_source_rgba(1, .95, .75, a); c.fill()
 
+def fireworks(c, T):
+    cols = [hx(x) for x in ('ff5a7a', 'ffd23f', '5ce1ff', '7dffa0', 'c58bff')]
+    c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for k in range(5):
+        u = T*.7 + k*.37; n = int(u); a = u-n
+        rng = np.random.default_rng(100+n*5+k)
+        x, y, R = 120+rng.random()*(W-240), 180+rng.random()*430, 150+rng.random()*110
+        r = R*(1-(1-a)**3); col = cols[int(rng.integers(len(cols)))]
+        c.set_source_rgba(*col[:3], 1-a*a)
+        for j in range(18):
+            q = j*math.tau/18
+            c.move_to(x+math.cos(q)*r*.7, y+math.sin(q)*r*.7+60*a*a); c.line_to(x+math.cos(q)*r, y+math.sin(q)*r+90*a*a)
+        c.stroke()
+
 def rain(c, T):
     rng = np.random.default_rng(11)
     c.set_line_width(4); c.set_source_rgba(.75, .85, 1, .45)
@@ -150,6 +165,7 @@ def draw(c, sc, t, k, T):
     elif shot in ('stare', 'alone'): sky(c, hx('12081e'), hx('4a2150'))
     elif shot in ('hero', 'reveal', 'stage'): sky(c, hx('3f8fe0'), hx('bfe6ff'))
     else: sky(c, hx('17113f'), hx('6a4a98'))
+    if sc.get('fireworks'): fireworks(c, T)
     h, v, e = sc.get('hero', ''), sc.get('villain', ''), smooth(k)
     if shot in ('street', 'faces'):
         cam = Cam(lerp((0,10,13), (0,5.2,7), e), lerp((0,1,-9), (0,2.2,-8), e)) if shot == 'street' else Cam(lerp((-2.6,3.4,5.2), (2.6,3.2,4.4), e), (0,2.4,-4))

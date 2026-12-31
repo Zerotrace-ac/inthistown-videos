@@ -74,3 +74,11 @@
 - Ideenquelle: eigene Zahlen und allgemeines Hook-Muster (eigene Aktion, sofortige Folge); Websuche brachte nichts Uebernommenes.
 - Praemisse: Wer einer Statue winkt, ist ihr bester Freund; der Parkwaechter, der das Winken verbietet, ist selbst eine Statue.
 - Neu: Gegenspieler ist selbst das Verbotene und wird durch Freundlichkeit gerettet.
+
+## 2026-12-31, Video 014 (Mittagslauf)
+- Zahlen (Windsor-Cache): 013 (Statue) 85 Views, Sehdauer 3,8 s; 012 76/7,4 s; 011 101/4,0 s; 010 73/3,7 s; 009 75/5,3 s; 008 (Nieser) 83, 7 Likes, 9,8 s; 007 168/4,4 s; 006 164/4,1 s; 005 171/3,4 s. Die meisten springen weiter in den ersten Sekunden ab; noch wenig Daten.
+- Ideenquelle: Anlass Silvester und eigene Zahlen (eigene Aktion, sofortige Folge); Websuche brachte nichts Uebernommenes.
+- Praemisse: Wer zu frueh "Happy New Year" ruft, startet das Jahr neu; der Kalenderverkaeufer stellt alle Uhren vor.
+- Neu: Anlassbezogene Geschichte; Loesung durch Warten auf die Sonne statt Uhren.
+- Video 014 um 10:59 UTC gepostet.
+- Engine: neuer Szenen-Schluessel "fireworks": true (Feuerwerk hinter den Haeusern); 002 und 014 mit Stills geprueft, Feuerwerk separat getestet.
