@@ -1,0 +1,20 @@
+{"title":"I cheered one minute early",
+ "caption":"I yelled Happy New Year one minute early. Big mistake 🎆 Which clock do you trust tonight? (AI voice)\n\n#storytime #story #plottwist #newyear #inthistown",
+ "scenes":[
+ {"shot":"hero","text":"Happy New Year! Oh no. One minute early.","hero":"YAY!","mood":"o","hit":true,"night":true,"snow":true,"crowd":["SHH!","NO!","EARLY!","OH NO"]},
+ {"shot":"street","text":"In this town, one early cheer restarts the whole year.","night":true,"snow":true,"crowd":["AGAIN?","NOT NOW","MY CAKE!","JANUARY?"]},
+ {"shot":"faces","text":"Back to January. And everyone blamed me.","night":true,"snow":true,"mood":"o","crowd":["YOU!","UGH","THANKS","WOW"]},
+ {"shot":"alone","text":"But my clock really said midnight.","hero":"HUH?","night":true},
+ {"shot":"stage","text":"Only one man was smiling. The calendar seller.","villain":"BUY NOW","night":true},
+ {"shot":"party","text":"Every restart, we all buy a new calendar. From him.","villain":"SOLD!","banner":"Calendars!","night":true},
+ {"shot":"climb","text":"So I sneaked up behind his stall.","hero":"...","night":true},
+ {"shot":"reveal","text":"And the keys to every clock fell out of his coat.","villain":"!MY KEYS","hit":true,"night":true,"wind":true},
+ {"shot":"stare","text":"He sets our clocks one minute fast. Every single year.","villain":"!TICK","hit":true},
+ {"shot":"stare","text":"Then he grinned. So which clock will you trust tonight?","villain":"!GUESS"},
+ {"shot":"alone","text":"He was right. Any clock could be lying.","hero":"HMM"},
+ {"shot":"shock","text":"So I shouted: forget the clocks! We wait for the sun!","hero":"!SUN","villain":"!NO","hit":true,"night":true},
+ {"shot":"faces","text":"All night, the whole town waited in the snow. Not one cheer.","night":true,"snow":true,"mood":"flat","crowd":["SHH","SO COLD","SLEEPY","SOON?"]},
+ {"shot":"street","text":"Then the sun came up. Happy New Year! And this time, it stayed.","crowd":["HOORAY!","YAY!","FINALLY","WE DID IT"]},
+ {"shot":"leave","text":"He left crying. Now he has to print a new calendar.","villain":"SNIFF"},
+ {"shot":"finale","text":"So tonight, do me a favor. Do not cheer early.","hero":"SHH!"}
+ ]}
