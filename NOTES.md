@@ -82,3 +82,9 @@
 - Neu: Anlassbezogene Geschichte; Loesung durch Warten auf die Sonne statt Uhren.
 - Video 014 um 10:59 UTC gepostet.
 - Engine: neuer Szenen-Schluessel "fireworks": true (Feuerwerk hinter den Haeusern); 002 und 014 mit Stills geprueft, Feuerwerk separat getestet.
+
+## 2026-12-31, Video 015 (Abendlauf)
+- Zahlen (Windsor): 014 (Neujahr zu frueh) 75 Views, 11 Likes, Sehdauer 9,1 s, 8 % zu Ende (bisher bester Wert bei Likes und Zu-Ende-Quote); 013 85/3,8 s; 012 76/7,4 s; 008 (Nieser) 83, 7 Likes, 9,8 s. Anlass und Ereignis-Hook scheinen zu helfen (noch wenig Daten).
+- Ideenquelle: virlo.ai (Trendseiten 21.12. und Storytime: Neugier-Hook, ueberraschendste Zeile zuerst, ca. 1 Minute) und eigene Zahlen (Silvester). Nur Muster uebernommen.
+- Praemisse: Neujahrsvorsaetze kann man nicht mehr abbrechen; der Ohrstoepselverkaeufer schreibt sie in fremdem Namen.
+- Neu: Hook ist Gesang; Gegenspieler wird durch eine selbst geschriebene Karte zum Zuhoeren gezwungen.

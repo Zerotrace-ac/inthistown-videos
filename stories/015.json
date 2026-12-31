@@ -1,0 +1,20 @@
+{"title":"I cannot stop singing",
+ "caption":"I can't stop singing, and I never promised to 🎤 What will you promise tonight? (AI voice)\n\n#storytime #story #plottwist #newyear #inthistown",
+ "scenes":[
+ {"shot":"hero","text":"La la la! Oh no. I cannot stop singing.","hero":"LA LA!","mood":"o","hit":true,"night":true,"crowd":null},
+ {"shot":"faces","text":"In this town, you can never stop a New Year's promise.","night":true,"mood":"o","crowd":["JOG","HUG!","MOP","RUN","HUGS!","SWEEP"]},
+ {"shot":"street","text":"The baker keeps jogging. My aunt hugs strangers. Grandpa mops the road.","crowd":["JOG JOG","HUG!","MOP MOP","HELP","SO TIRED","HUGS!"]},
+ {"shot":"alone","text":"But I never promised to sing.","hero":"HUH?","night":true},
+ {"shot":"stage","text":"Only one man looked happy. The earplug seller.","villain":"EARPLUGS","night":true},
+ {"shot":"party","text":"The louder we got, the more earplugs he sold.","villain":"SOLD!","banner":"Earplugs!","night":true},
+ {"shot":"climb","text":"So I sneaked up to his little stall.","hero":"LA...","night":true},
+ {"shot":"reveal","text":"And a pile of promise cards flew out of his coat.","villain":"!MY CARDS","hit":true,"night":true,"wind":true},
+ {"shot":"stare","text":"He had written our promises himself. And signed our names.","villain":"!HEHE","hit":true},
+ {"shot":"stare","text":"Then he grinned. A promise can never be erased.","villain":"!NEVER"},
+ {"shot":"alone","text":"He was right. But one card was still blank.","hero":"HMM","night":true},
+ {"shot":"shock","text":"So I wrote: I will only sing right next to him!","villain":"!NO","hit":true,"night":true},
+ {"shot":"stage","text":"Now I sing in his ear. All day. All night.","villain":"!MY EARS","night":true},
+ {"shot":"leave","text":"He tore up every card, just to make it stop.","villain":"ENOUGH"},
+ {"shot":"street","text":"The baker sat down. My aunt let go. Grandpa dropped the mop.","crowd":["PHEW!","FINALLY","FREE!","AHH","NAP TIME","YAY!"]},
+ {"shot":"finale","text":"Me? I kept one card. He still hides when he sees me.","hero":"LA LA!","fireworks":true,"night":true}
+ ]}
