@@ -1,0 +1,19 @@
+{"title":"I snapped and the sun went out",
+ "caption":"I snapped my fingers once. Then the sun went out 🌑 Would you snap again? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes":[
+ {"shot":"hero","text":"Snap! Oh no. I just turned off the sun.","hero":"SNAP!","mood":"o","night":true,"hit":true,"crowd":["HEY!","DARK!","WHO?","OH NO"]},
+ {"shot":"street","text":"In this town, one finger snap switches off the daylight.","night":true,"crowd":["HELP","MY TOE","OUCH","LAMP?","MOM!","EEK!"]},
+ {"shot":"faces","text":"It stays dark until the one who snapped says goodnight.","night":true,"crowd":["SAY IT!","NOW","PLEASE","HURRY","WELL?","SAY IT!"]},
+ {"shot":"alone","text":"So I said goodnight. Nothing happened.","hero":"UH...","mood":"o","night":true},
+ {"shot":"faces","text":"That could only mean one thing. I was not the only one.","night":true,"mood":"flat","crowd":["WHO?","NOT ME","HMM","WHO?","NOT ME","HMM"]},
+ {"shot":"stage","text":"Everyone was stumbling around. Except the baker.","villain":"YAWN","night":true},
+ {"shot":"stare","text":"He was wearing pajamas, and holding a pillow.","villain":"ZZZ","mood":"flat","night":true},
+ {"shot":"climb","text":"So I tiptoed closer, as quietly as I could.","hero":"...","night":true},
+ {"shot":"reveal","text":"And right in front of me, he snapped again!","villain":"!SNAP","night":true,"hit":true},
+ {"shot":"stare","text":"He looked at me and whispered: five more minutes.","villain":"5 MIN","mood":"flat","night":true},
+ {"shot":"alone","text":"He had baked before sunrise for thirty years.","hero":"OH...","night":true},
+ {"shot":"stare","text":"He never wanted to hurt anyone. He just wanted to sleep.","villain":"SLEEPY","mood":"flat","night":true},
+ {"shot":"hero","text":"So I made a deal. From now on, breakfast starts at ten.","hero":"DEAL?","mood":"smile","night":true},
+ {"shot":"shock","text":"He smiled, shouted goodnight, and the sun jumped back!","villain":"NIGHT!","dawn":true,"hit":true},
+ {"shot":"finale","text":"Now the whole town sleeps in. Best snap of my life.","hero":"ZZZ","dawn":true}
+ ]}

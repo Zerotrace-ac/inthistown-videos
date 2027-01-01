@@ -96,3 +96,9 @@
 - Neu: Hook ist ein einzelnes Wort ("Pancake!"); Gegenspieler schaemt sich und wird freundlich behandelt.
 - Video 016 um 10:59 UTC gepostet.
 - Engine: neuer Szenen-Schluessel "dawn": true (Sonnenaufgang); 002 und 016 mit Stills geprueft, Sonnenaufgang separat getestet.
+
+## 2027-01-01, Video 017 (Abendlauf)
+- Zahlen (Windsor): 016 (Pancake) 75 Views, mittlere Sehdauer 11,6 s, 6 % zu Ende (bisher laengste Sehdauer); 014 75/9,1 s, 11 Likes; 008 83/9,8 s, 7 Likes; 015 83/2,7 s. Eigene Aktion mit grosser, sofortiger Folge als Hook weiter vorn (wenig Daten).
+- Ideenquelle: eigene Zahlen; Websuche brachte nichts Uebernommenes.
+- Praemisse: Ein Fingerschnippen schaltet die Sonne aus; der Baecker will nur ausschlafen.
+- Neu: Wendung ueber den Muedigkeitsgrund; Loesung durch Verhandeln (Fruehstueck ab zehn).
