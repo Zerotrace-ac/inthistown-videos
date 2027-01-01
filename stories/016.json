@@ -1,0 +1,20 @@
+{"title":"My name is Pancake now",
+ "caption":"I said one word at breakfast. Now it is my name for a whole year 🥞 What would yours be today? (AI voice)\n\n#storytime #story #plottwist #newyear #inthistown",
+ "scenes":[
+ {"shot":"hero","text":"Pancake! Oh no. That is my name now.","hero":"PANCAKE!","mood":"o","hit":true,"crowd":["OH NO","HA HA","WHAT?","YIKES"]},
+ {"shot":"street","text":"In this town, your first word in January becomes your name.","snow":true,"crowd":["SOCKS","UH OH","TOAST","WHAT","MOM!","SOUP"]},
+ {"shot":"faces","text":"So every New Year's Day, people choose very carefully.","mood":"flat","crowd":["SHH","THINK","HMM","...","WAIT","SHH"]},
+ {"shot":"alone","text":"I was going to say Hero. But someone honked a horn.","hero":"HUH?"},
+ {"shot":"faces","text":"It was not just me. Everyone had been honked at.","mood":"o","crowd":["OUCH","EEK!","NOPE","MY FOOT","AAAH","HELP"]},
+ {"shot":"stage","text":"Only one man had said nothing at all. The town clerk.","villain":"..."},
+ {"shot":"party","text":"He happily wrote our silly names into his big book.","villain":"...","banner":"Name day!"},
+ {"shot":"climb","text":"So I sneaked up behind his desk.","hero":"..."},
+ {"shot":"reveal","text":"And a big red horn fell out of his coat.","villain":"!HONK","hit":true,"wind":true},
+ {"shot":"stare","text":"Under it was his old name tag. It said: Burp.","villain":"!BURP","hit":true},
+ {"shot":"alone","text":"For a whole year, everyone had laughed at him.","hero":"OH..."},
+ {"shot":"stare","text":"He did not want to be the only silly one.","villain":"SNIFF","mood":"flat"},
+ {"shot":"shock","text":"He had not spoken yet. I could have honked right back!","hero":"!HONK?","villain":"!NO","hit":true},
+ {"shot":"hero","text":"Instead, I gave him the horn and said: take your time.","hero":"HERE","mood":"smile"},
+ {"shot":"stage","text":"He took a deep breath, and whispered: sorry.","villain":"SORRY"},
+ {"shot":"finale","text":"So meet Mister Sorry. He buys my breakfast. Love, Pancake.","hero":"PANCAKE","fireworks":true,"night":true}
+ ]}
