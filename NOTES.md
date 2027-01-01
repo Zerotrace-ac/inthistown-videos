@@ -88,3 +88,11 @@
 - Ideenquelle: virlo.ai (Trendseiten 21.12. und Storytime: Neugier-Hook, ueberraschendste Zeile zuerst, ca. 1 Minute) und eigene Zahlen (Silvester). Nur Muster uebernommen.
 - Praemisse: Neujahrsvorsaetze kann man nicht mehr abbrechen; der Ohrstoepselverkaeufer schreibt sie in fremdem Namen.
 - Neu: Hook ist Gesang; Gegenspieler wird durch eine selbst geschriebene Karte zum Zuhoeren gezwungen.
+
+## 2027-01-01, Video 016 (Mittagslauf)
+- Zahlen (Windsor): 014 (Neujahr zu frueh) 75 Views, 11 Likes, Sehdauer 9,1 s; 015 (Singen) 83/2,7 s, 1 Like; 008 (Nieser) 83, 7 Likes, 9,8 s. Anlass allein reicht nicht; eine konkrete eigene Aktion mit sofortiger Folge scheint besser (noch wenig Daten).
+- Ideenquelle: Anlass Neujahrstag und eigene Zahlen; Websuche brachte nichts Uebernommenes.
+- Praemisse: Das erste Wort im Januar wird dein Name; der Stadtschreiber hupt alle an.
+- Neu: Hook ist ein einzelnes Wort ("Pancake!"); Gegenspieler schaemt sich und wird freundlich behandelt.
+- Video 016 um 10:59 UTC gepostet.
+- Engine: neuer Szenen-Schluessel "dawn": true (Sonnenaufgang); 002 und 016 mit Stills geprueft, Sonnenaufgang separat getestet.

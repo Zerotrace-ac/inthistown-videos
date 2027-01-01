@@ -12,6 +12,7 @@ VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_
 # snow: true = Schneefall ueber der Szene (in jedem shot).
 # fog: true = treibende Nebelschwaden ueber der Szene (in jedem shot).
 # fireworks: true = Feuerwerk am Himmel hinter den Haeusern (in jedem shot).
+# dawn: true = Sonnenaufgang (oranger Himmel, Sonne mit Strahlen; night hat Vorrang).
 # Schilder am Bildrand werden nach innen geschoben, damit nichts abgeschnitten wird.
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
@@ -121,6 +122,17 @@ def night_sky(c, T):
     for r, a in ((135, .08), (105, .12), (78, 1)):
         c.arc(880, 250, r, 0, 2*math.pi); c.set_source_rgba(1, .95, .75, a); c.fill()
 
+def dawn_sky(c, T):
+    sky(c, hx('4a5fb0'), hx('ffb36b'))
+    x, y = 230, 520
+    c.set_line_width(12); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgba(1, .9, .55, .45)
+    for j in range(14):
+        q = j*math.tau/14 + T*.15
+        c.move_to(x+math.cos(q)*135, y+math.sin(q)*135); c.line_to(x+math.cos(q)*210, y+math.sin(q)*210)
+    c.stroke()
+    for r, a in ((140, .2), (100, 1)):
+        c.arc(x, y, r, 0, 2*math.pi); c.set_source_rgba(1, .87, .4, a); c.fill()
+
 def fireworks(c, T):
     cols = [hx(x) for x in ('ff5a7a', 'ffd23f', '5ce1ff', '7dffa0', 'c58bff')]
     c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
@@ -162,6 +174,7 @@ def fog(c, T):
 def draw(c, sc, t, k, T):
     shot = sc['shot']; mood = sc.get('mood')
     if sc.get('night'): night_sky(c, T)
+    elif sc.get('dawn'): dawn_sky(c, T)
     elif shot in ('stare', 'alone'): sky(c, hx('12081e'), hx('4a2150'))
     elif shot in ('hero', 'reveal', 'stage'): sky(c, hx('3f8fe0'), hx('bfe6ff'))
     else: sky(c, hx('17113f'), hx('6a4a98'))
