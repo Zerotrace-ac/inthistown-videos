@@ -110,3 +110,9 @@
 - Neu: Stimmentausch, Gegenspieler ist ein einsamer alter Mann, Pointe mit neuem Tausch.
 - Video 018 um 10:59 UTC gepostet (KI-Kennzeichnung an, TikTok gab keine Post-ID zurueck).
 - Engine: neuer Szenen-Schluessel "hearts": true (aufsteigende Herzen); 002 und 018 mit Stills geprueft, Herzen separat getestet.
+
+## 2027-01-02, Video 019 (Abendlauf)
+- Zahlen (Windsor): 018 (Bellen) 77 Views, 7 Likes, Sehdauer 6,3 s; 017 78/7,9 s; 016 75/11,6 s; 014 76/9,0 s, 11 Likes; 008 83/9,8 s. Noch wenig Daten, kein klarer Sieger.
+- Ideenquelle: eigene Zahlen (eigene Aktion, sofortige Folge); Websuche brachte nichts Uebernommenes.
+- Praemisse: Wer pfeift, zu dem kommt sein Haus; ein Hausverkaeufer pfeift fremde Haeuser zu sich.
+- Neu: Gegenstand statt Person folgt; Loesung durch gemeinsames Pfeifen, der Gegenspieler wird von seinem alten Haus heimgeholt.
