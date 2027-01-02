@@ -108,3 +108,5 @@
 - Ideenquelle: eigene Zahlen; Websuche brachte nichts Uebernommenes.
 - Praemisse: Wer einen Hund zurueck anbellt, tauscht die Stimme; der Hund will, dass jemand an den Geburtstag seines Besitzers denkt.
 - Neu: Stimmentausch, Gegenspieler ist ein einsamer alter Mann, Pointe mit neuem Tausch.
+- Video 018 um 10:59 UTC gepostet (KI-Kennzeichnung an, TikTok gab keine Post-ID zurueck).
+- Engine: neuer Szenen-Schluessel "hearts": true (aufsteigende Herzen); 002 und 018 mit Stills geprueft, Herzen separat getestet.

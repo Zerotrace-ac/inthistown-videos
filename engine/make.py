@@ -13,6 +13,7 @@ VOICE = os.environ.get('VOICE_DIR', os.path.expanduser('~/.voices/vits-piper-en_
 # fog: true = treibende Nebelschwaden ueber der Szene (in jedem shot).
 # fireworks: true = Feuerwerk am Himmel hinter den Haeusern (in jedem shot).
 # dawn: true = Sonnenaufgang (oranger Himmel, Sonne mit Strahlen; night hat Vorrang).
+# hearts: true = aufsteigende Herzen ueber der Szene (in jedem shot).
 # Schilder am Bildrand werden nach innen geschoben, damit nichts abgeschnitten wird.
 # hero/villain: Text auf dem Schild, "!" davor = rot. crowd: feste Liste oder null (keine Schilder).
 SHOTS = ('street', 'faces', 'hero', 'stage', 'party', 'reveal', 'stare', 'alone', 'climb', 'shock', 'leave', 'finale')
@@ -171,6 +172,15 @@ def fog(c, T):
         g.add_color_stop_rgba(0, .86, .88, .95, .3); g.add_color_stop_rgba(1, .86, .88, .95, 0)
         c.set_source(g); c.arc(0, 0, r, 0, 2*math.pi); c.fill(); c.restore()
 
+def hearts(c, T):
+    rng = np.random.default_rng(19)
+    for x, y, v, r, ph in zip(rng.random(26)*W, rng.random(26)*H, 130+rng.random(26)*170, 18+rng.random(26)*24, rng.random(26)*6.3):
+        x += 30*math.sin(T*1.7+ph); y = (y-v*T) % (H+160)-80
+        c.move_to(x, y+r)
+        c.curve_to(x-r*1.8, y-r*.2, x-r*.8, y-r*1.4, x, y-r*.45)
+        c.curve_to(x+r*.8, y-r*1.4, x+r*1.8, y-r*.2, x, y+r)
+        c.set_source_rgba(1, .35, .5, .75); c.fill()
+
 def draw(c, sc, t, k, T):
     shot = sc['shot']; mood = sc.get('mood')
     if sc.get('night'): night_sky(c, T)
@@ -250,6 +260,7 @@ def frame(c, story, times, caps, T):
     if sc.get('rain'): rain(c, T)
     if sc.get('snow'): snow(c, T)
     if sc.get('fog'): fog(c, T)
+    if sc.get('hearts'): hearts(c, T)
     c.restore()
     g = cairo.RadialGradient(W/2, H*.45, 500, W/2, H*.45, 1250)
     g.add_color_stop_rgba(0,0,0,0,0); g.add_color_stop_rgba(1,0,0,0,.72); c.set_source(g); c.paint()
