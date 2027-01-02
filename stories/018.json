@@ -1,0 +1,129 @@
+{
+ "title": "I barked back and lost my voice",
+ "caption": "I barked back at a dog. Just once. Now he has my voice \ud83d\udc36 What would your pet say first? (AI voice)\n\n#storytime #story #plottwist #animation #inthistown",
+ "scenes": [
+  {
+   "shot": "hero",
+   "text": "Woof! Oh no. A dog just stole my voice.",
+   "hero": "WOOF!",
+   "mood": "o",
+   "hit": true,
+   "crowd": [
+    "HUH?",
+    "WOOF?",
+    "EW",
+    "OH NO"
+   ]
+  },
+  {
+   "shot": "street",
+   "text": "In this town, if you bark back at a dog, you trade voices.",
+   "crowd": [
+    "WOOF",
+    "HELLO",
+    "MEOW?",
+    "SHH!",
+    "NOPE",
+    "SHH!"
+   ]
+  },
+  {
+   "shot": "faces",
+   "text": "That is why people here never, ever answer a dog.",
+   "crowd": [
+    "SHH!",
+    "NEVER",
+    "DON'T",
+    "SHH!",
+    "NOPE",
+    "NEVER"
+   ]
+  },
+  {
+   "shot": "alone",
+   "text": "Now I could only bark. And the dog could talk.",
+   "hero": "WOOF...",
+   "mood": "o"
+  },
+  {
+   "shot": "street",
+   "text": "The dog ran down the street and talked to everyone.",
+   "mood": "o",
+   "crowd": [
+    "A DOG?",
+    "HI DOG",
+    "HE TALKS",
+    "WHAT?",
+    "RUN!",
+    "HUH?"
+   ]
+  },
+  {
+   "shot": "faces",
+   "text": "He said the baker drops crumbs. The mayor sings in the bath.",
+   "mood": "o",
+   "crowd": [
+    "WHAT?!",
+    "HA!",
+    "NO!",
+    "HA HA",
+    "MY BATH",
+    "CRUMBS?"
+   ]
+  },
+  {
+   "shot": "climb",
+   "text": "So I chased him, all the way to his owner.",
+   "hero": "WOOF!"
+  },
+  {
+   "shot": "stare",
+   "text": "His owner was a very quiet old man, standing all alone.",
+   "villain": "...",
+   "mood": "flat"
+  },
+  {
+   "shot": "reveal",
+   "text": "Then the dog shouted: today is his birthday!",
+   "villain": "!TODAY",
+   "hit": true
+  },
+  {
+   "shot": "stare",
+   "text": "Nobody had remembered it. Not for nine whole years.",
+   "villain": "9 YEARS",
+   "mood": "flat",
+   "night": true
+  },
+  {
+   "shot": "alone",
+   "text": "That dog never wanted my secrets. He wanted a party.",
+   "hero": "OH...",
+   "night": true
+  },
+  {
+   "shot": "party",
+   "text": "So we brought cake, candles, and the loudest song ever.",
+   "banner": "HAPPY BIRTHDAY",
+   "villain": "ME?!",
+   "mood": "o",
+   "fireworks": true,
+   "night": true,
+   "crowd": null
+  },
+  {
+   "shot": "shock",
+   "text": "The old man laughed so hard that he barked at the dog!",
+   "villain": "WOOF!",
+   "hit": true,
+   "fireworks": true,
+   "night": true
+  },
+  {
+   "shot": "finale",
+   "text": "I got my voice back. He is still chasing squirrels.",
+   "hero": "HI!",
+   "dawn": true
+  }
+ ]
+}

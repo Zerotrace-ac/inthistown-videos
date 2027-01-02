@@ -102,3 +102,9 @@
 - Ideenquelle: eigene Zahlen; Websuche brachte nichts Uebernommenes.
 - Praemisse: Ein Fingerschnippen schaltet die Sonne aus; der Baecker will nur ausschlafen.
 - Neu: Wendung ueber den Muedigkeitsgrund; Loesung durch Verhandeln (Fruehstueck ab zehn).
+
+## 2027-01-02, Video 018 (Mittagslauf)
+- Zahlen (Windsor-Cache): 017 (Schnippen) 78 Views, Sehdauer 7,9 s; 016 (Pancake) 75/11,6 s; 014 76/9,0 s, 11 Likes; 008 83/9,8 s; 015 83/2,7 s. Eigene Aktion mit sofortiger Folge weiter vorn (wenig Daten).
+- Ideenquelle: eigene Zahlen; Websuche brachte nichts Uebernommenes.
+- Praemisse: Wer einen Hund zurueck anbellt, tauscht die Stimme; der Hund will, dass jemand an den Geburtstag seines Besitzers denkt.
+- Neu: Stimmentausch, Gegenspieler ist ein einsamer alter Mann, Pointe mit neuem Tausch.
